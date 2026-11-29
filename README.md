@@ -34,3 +34,8 @@ conftest.py                # makes the repo root importable by pytest
 | E3 delivery slice | create branch → commit → push → PR → checks → human-approved merge → verify |
 
 Do not add real project code here. When the platform needs a real target, it gets its own repository.
+
+## Smoke test log
+
+- 2026-11-29: branch, PR, required check and merge path exercised during setup.
+
