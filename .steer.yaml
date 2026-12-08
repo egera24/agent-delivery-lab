@@ -1,0 +1,14 @@
+# SteerMe settings for this repo (read by the runner from the local clone).
+base: main
+checks:
+  - name: test
+    run: uvx pytest -q
+protected:
+  - .github/
+  - .steer.yaml
+test_paths: ["tests/", "test_"]
+caps:
+  rounds: 3
+  review_rounds: 1
+  usd: 2.0
+  minutes: 30
