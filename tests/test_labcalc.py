@@ -1,4 +1,4 @@
-from labcalc import add, is_even
+from labcalc import add, is_even, subtract
 
 
 def test_add_positive():
@@ -7,6 +7,14 @@ def test_add_positive():
 
 def test_add_negative():
     assert add(-2, -3) == -5
+
+
+def test_subtract_positive():
+    assert subtract(5, 3) == 2
+
+
+def test_subtract_negative():
+    assert subtract(3, 5) == -2
 
 
 def test_is_even():

@@ -10,6 +10,11 @@ def add(a: int, b: int) -> int:
     return a + b
 
 
+def subtract(a: int, b: int) -> int:
+    """Return the difference of two integers (a - b)."""
+    return a - b
+
+
 def is_even(n: int) -> bool:
     """Return True when n is even."""
     return n % 2 == 0
